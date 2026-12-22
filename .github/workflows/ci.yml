@@ -20,5 +20,5 @@ jobs:
       - run: bash scripts/fetch-vectors.sh
       - run: cargo test
       - run: cargo test --manifest-path ffi/Cargo.toml
-      - run: cargo run --release --manifest-path conformance/Cargo.toml
+      - run: cd conformance && cargo run --release
       - run: cd js && npx --yes -p typescript tsc -p tsconfig.json && node --test test/*.test.mjs
