@@ -1,0 +1,4 @@
+module ForgeSwornMlKem {
+    header "forgesworn_ml_kem.h"
+    export *
+}

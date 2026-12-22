@@ -1,0 +1,21 @@
+[package]
+name = "forgesworn-ml-kem-ffi"
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT OR Apache-2.0"
+publish = false
+
+[lib]
+name = "forgesworn_ml_kem"
+crate-type = ["cdylib", "staticlib"]
+
+[dependencies]
+forgesworn-ml-kem = { path = ".." }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

@@ -1,0 +1,21 @@
+[package]
+name = "forgesworn-ml-kem"
+version = "0.0.0"
+edition = "2021"
+rust-version = "1.81"
+license = "MIT OR Apache-2.0"
+description = "ML-KEM (FIPS 203) for ML-KEM-512, ML-KEM-768 and ML-KEM-1024: zero dependencies, no_std, constant-time"
+publish = false
+
+[dependencies]
+
+[profile.test]
+opt-level = 3
+
+[profile.dev]
+opt-level = 3
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
