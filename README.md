@@ -20,4 +20,4 @@ Verified on 22 December 2026 on Apple Silicon (M4):
 
 ## Licence
 
-MIT OR Apache-2.0
+MIT OR Apache-2.0, at your option. See [LICENSE-MIT](LICENSE-MIT) and [LICENSE-APACHE](LICENSE-APACHE).
